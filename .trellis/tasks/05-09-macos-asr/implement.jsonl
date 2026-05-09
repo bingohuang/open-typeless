@@ -1,0 +1,7 @@
+{"type": "spec", "path": ".trellis/spec/backend/index.md", "description": "后端开发规范"}
+{"type": "spec", "path": ".trellis/spec/frontend/index.md", "description": "前端开发规范"}
+{"type": "spec", "path": ".trellis/spec/shared/index.md", "description": "共享代码规范"}
+{"type": "research", "path": ".trellis/tasks/05-09-macos-asr/research/volcengine-asr.md", "description": "火山引擎 ASR API 集成方案"}
+{"type": "research", "path": ".trellis/tasks/05-09-macos-asr/research/electron-macos-integration.md", "description": "macOS 系统集成方案"}
+{"type": "research", "path": ".trellis/tasks/05-09-macos-asr/research/electron-ts-react-scaffold.md", "description": "项目脚手架配置方案"}
+{"type": "prd", "path": ".trellis/tasks/05-09-macos-asr/prd.md", "description": "产品需求文档和任务拆分规划"}
